@@ -4,7 +4,7 @@ The links below go to videos of the project in action.
 
 [Multiplication](https://www.youtube.com/watch?v=HVL-uWiBmCo)
 
-[Fibonacci](https://www.youtube.com/watch?v=fAP4hP_PZe8)
+[Fibonacci, signed integers](https://www.youtube.com/watch?v=fAP4hP_PZe8)
 
 [Collatz conjecture](https://www.youtube.com/watch?v=4UPMUuG4BVA)
 
