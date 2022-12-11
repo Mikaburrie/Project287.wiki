@@ -9,7 +9,7 @@ The above diagram shows how the processor works. It is based on Von Neumann arch
 
 Controller FSM Diagram:
 ![Controller FSM](https://github.com/Mikaburrie/Project287/blob/main/report_images/controller.png)
-The controller doesn't implement every instruction defined in RV32I. The cause of this is described on the Design Process page. The table below outlines which instructions are/aren't supported.
+The controller doesn't implement every instruction defined in RV32I. The main cause of this is described on the Design Process page. The table below outlines which instructions are/aren't supported. For the last three instructions, I choose to omit them since they mostly deal with system functionality that isn't present in a design as simple as mine.
 
 ![Instruction table of implemented instructions](https://github.com/Mikaburrie/Project287/blob/main/report_images/instructions_impl.png)
 
