@@ -16,4 +16,4 @@ The only missing piece at this point was memory. This was where I realized my pr
 
 This was the turning point in the project. Before this point, everything I did was on my own computer at my apartment, and all testing was done with test benches. Now it was time to put the design on physical hardware. I had to encapsulate the processor in another module to provide an interface between the board and processor. This added debouncing to the inputs, an adjustable clock speed, and radix selection for the output display. It was at this point that I mapped memory address 255 to the input/output.
 
-Finally, it was time to put a program on the board. I ended up writing assembly code from scratch and translated that into instructions by hand. Not fun.
+Finally, it was time to put a program on the board. I ended up writing assembly code from scratch and translated that into instructions by hand. Not fun. Even less fun to debug.
