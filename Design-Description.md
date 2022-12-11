@@ -12,3 +12,5 @@ Controller FSM Diagram:
 The controller doesn't implement every instruction defined in RV32I. The cause of this is described on the Design Process page. The table below outlines which instructions are/aren't supported.
 
 ![Instruction table of implemented instructions](https://github.com/Mikaburrie/Project287/blob/main/report_images/instructions_impl.png)
+
+The machine is programmed through a memory initialization file located at [./modules/memory/meminit.mif](https://github.com/Mikaburrie/Project287/blob/main/modules/memory/meminit.mif). The program that is loaded has a selector that allows the user to run a couple of different numerical algorithms. A demonstration of the program can be found on the Results & Demo page.
