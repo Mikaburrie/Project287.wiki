@@ -1,4 +1,4 @@
-So what exactly is a computer? In simple terms, a computer is a machine that executes instructions. In this context, instructions are binary numbers that specify an operation, its inputs, and where its outputs will go. The instructions that a computer can perform are referred to as its 'instruction set'.
+So what exactly is a computer? In simple terms, a computer is a machine that executes instructions. In this context, instructions are binary strings that specify an operation, its inputs, and where its outputs will go. The instructions that a computer can perform are referred to as its 'instruction set'.
 
 For computers to be useful, they need to have programs written for them. Unfortunately, programming is a very complex and time consuming process. If two computers have different instruction sets, a program that runs on one computer won't run on the other. As a result, two different programs would have to be written to solve the same problem, and that is just unnecessary work. To deal with this, ISA (instruction set architecture) specifications exist, which define an instruction set and how it should function.
 
