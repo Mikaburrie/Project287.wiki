@@ -4,4 +4,4 @@ For computers to be useful, they need to have programs written for them. Unfortu
 
 For this project, I implemented a subset of the [RV32I base integer instruction set](https://www.cse.cuhk.edu.hk/~byu/CENG3420/2022Spring/doc/RV32-reference-2.pdf), which is part of the [RISC-V ISA](https://riscv.org/technical/specifications/). A table of the RV32I instructions is shown below.
 
-![Instruction table](https://book.rvemu.app/img/2-1-1.png)
+![Instruction table](https://github.com/Mikaburrie/Project287/blob/main/report_images/instructions_full.png)
