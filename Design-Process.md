@@ -1,14 +1,14 @@
-Designing a processor is a daunting task. The logic of a processor is complex, so there are plenty of opportunities to make mistakes and shoot yourself in the foot. Luckily for me, this wasn't my first rodeo. I have previously built a 2 bit (very impressive) processor with redstone in Minecraft, so I already had a good understanding of what components I needed. I came up with five - a controller, an alu, registers, memory, and a program counter.
+Designing a processor from the ground up is a daunting task. Luckily for me, this wasn't my first time doing this. I had previously built a 2 bit (very impressive) processor with redstone in Minecraft, so I already had an understanding of the modules I needed. I came up with five - a controller, an alu, registers, memory, and a program counter.
 
 The first thing I did was try to make a diagram for the processor, but I didn't very far with that. It quickly became apparent that designing with a top down approach wasn't going to get me very far. I changed to a bottom up approach, focusing on building the modules independent of each other and connecting them later.
 
-The first module I finished was the ALU. Implementing and testing this part was quite straight forward since the ALU is mostly combination logic.
+The first module I finished was the ALU. Implementing and testing this part was quite straight forward since it is basically a multiplexer.
 
-After the ALU, I created the program registers. This was quick.
+After the ALU, I created the program registers. This was quick thanks to Quartus.
 
-With the ALU and registers complete, there was enough in the design to implement LUI along with all arithmetic instructions that had immediates. This is where I would say I made the biggest design error. I implemented the state machine in an odd way, which had an unanticipated limitation later in the design.
+With the ALU and registers complete, there was enough in the design to implement the LUI instruction along with all arithmetic instructions that had immediates. This is where I made the biggest design error. I implemented the state machine in an odd way which created an unanticipated limitation later in the design.
 
-At this point, only one instruction could be executed. The next goal was to be able to execute multiple instructions. For this, the program counter was needed. For the initial implementation, I created a counter that would add one of the controller's outputs to itself. I used this counter to feed hard-coded instructions from the program counter to the controller.
+At this point, only one instruction could be executed in a program. The next goal was to be able to execute multiple instructions. For this, the program counter was needed. For the initial implementation, I created a counter that would add one of the controller's outputs to itself. I used this counter to feed hard-coded instructions from the program counter to the controller.
 
 Now that the counter existed, it was time to implement jumping and branching. This went surprisingly quick.
 
